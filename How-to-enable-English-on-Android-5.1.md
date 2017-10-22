@@ -1,4 +1,4 @@
-1. Install and open [startSettings](https://github.com/yuliskov/SmartYouTubeTV/releases/download/6.8.19/startSettings.apk).
-2. Select the language and input menu with a Globe icon. ![](https://github.com/yuliskov/SmartYouTubeTV/releases/download/6.8.19/Xiaomi_Mi_Box_3_Android_Settings.1.jpg)
-3. Then click on the first item to change the language. ![](https://github.com/yuliskov/SmartYouTubeTV/releases/download/6.8.19/Xiaomi_Mi_Box_3_Android_Settings_Chinese.1.jpg)
-4. There are just four languages, three variants of the Chinese language, and English. ![](https://github.com/yuliskov/SmartYouTubeTV/releases/download/6.8.19/Xiaomi_Mi_Box_3_Enhanced-Pro_Chinese_English.1.jpg)
+1. Install and open [startSettings](http://smartyoutubetv.github.io/images/files/5.1/startSettings.apk).
+2. Select the language and input menu with a Globe icon. ![](http://smartyoutubetv.github.io/images/files/5.1/1_Android_Settings_Chinese.jpg)
+3. Then click on the first item to change the language. ![](http://smartyoutubetv.github.io/images/files/5.1/2_Android_Settings.jpg)
+4. There are just four languages, three variants of the Chinese language, and English. ![](http://smartyoutubetv.github.io/images/files/5.1/3_Android_Chinese_English.jpg)
