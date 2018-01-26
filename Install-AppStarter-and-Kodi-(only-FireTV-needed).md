@@ -3,7 +3,7 @@ Install AppStarter and Kodi
 
 **Install AppStarter and Kodi in less than 5 minutes without anything else than the FireTV itself.**
 
-[ :+1: If you like it, don't forget to buy me a cup of coffee :+1: ](README.md#user-content-donation) 
+[ :+1: If you like it, don't forget to buy me a cup of coffee :+1: ](/master/README.md#user-content-donation) 
 
 ### Short Version:
  * Enable "ADB Debugging" and "Apps from Unknown Sources" in Developer Options
