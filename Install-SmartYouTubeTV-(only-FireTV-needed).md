@@ -1,7 +1,7 @@
-Install AppStarter and Kodi
+Install SmartYouTubeTV
 =========
 
-**Install AppStarter and Kodi in less than 5 minutes without anything else than the FireTV itself.**
+**Install SmartYouTubeTV in less than 5 minutes without anything else than the FireTV itself.**
 
 [ :+1: If you like it, don't forget to buy me a cup of coffee :+1: ](https://github.com/yuliskov/SmartYouTubeTV/blob/master/README.md#user-content-donation) 
 
